@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verdant Reserve | Gourmet Green Beans Coffee</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Didot", serif;
+      background-color: #f8f6f2;
+      color: #1a1a1a;
+    }
+
+    header {
+      background: url('[images.unsplash.com](https://images.unsplash.com/photo-1511920170033-f8396924c348)') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      font-size: 4rem;
+      letter-spacing: 3px;
+    }
+
+    .section {
+      max-width: 950px;
+      margin: 80px auto;
+      padding: 0 20px;
+      line-height: 1.7;
+    }
+
+    .section h2 {
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+      font-weight: 300;
+    }
+
+    .beans-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .lux-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      font-size: 0.95rem;
+    }
+
+    .lux-table td {
+      padding: 10px 5px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .lux-table td:first-child {
+      font-weight: bold;
+      color: #555;
+      width: 160px;
+    }
+
+    form {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+    }
+
+    input[type="email"] {
+      padding: 12px;
+      font-family: inherit;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 100%;
+      max-width: 350px;
+      margin-bottom: 12px;
+    }
+
+    button {
+      background-color: #1a1a1a;
+      color: white;
+      padding: 12px 25px;
+      font-family: inherit;
+      font-size: 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #3a3a3a;
+    }
+
+    footer {
+      background: #1a1a1a;
+      color: #ccc;
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 0.9rem;
+      margin-top: 80px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Verdant Reserve</h1>
+</header>
+
+<section class="section">
+  <h2>Gourmet Green Beans Coffee</h2>
+  <p>
+    Sourced from high-altitude micro‑lots and hand‑selected at peak ripeness,
+    our green beans represent the purest expression of coffee. Each batch
+    offers an intricate balance of aroma, body, and terroir—crafted for
+    artisans, roasters, and connoisseurs who demand excellence.
+  </p>
+</section>
+
+<section class="section">
+  <h2>Signature Origins</h2>
+
+  <div class="beans-grid">
+    <div class="card">
+      <h3>Ethiopia — Yirgacheffe</h3>
+      <p>Floral, tea‑like, intensely aromatic. Perfect for delicate light roasts.</p>
+    </div>
+    <div class="card">
+      <h3>Colombia — Huila</h3>
+      <p>Balanced sweetness with stone‑fruit and caramel notes.</p>
+    </div>
+    <div class="card">
+      <h3>Kenya — AA Nyeri</h3>
+      <p>Vibrant acidity, berry complexity, and refined structure.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Costa Rican Elite — Agro Bernie</h2>
+  <p>
+    <strong>Premium Catigua green beans</strong> from the highlands of <strong>Cedral Hills, Costa Rica</strong>.  
+    Cultivated with care across <strong>35,000 trees</strong> for discerning roasters worldwide.
+  </p>
+  <p>
+    Nestled in the highlands of Cedral Hills, Costa Rica, <strong>Agro Bernie</strong>
+    represents three generations of coffee cultivation expertise.  
+    Our Catigua trees thrive at <strong>1,600 meters</strong> above sea level, where cool mountain air
+    and volcanic soil create the perfect conditions for exceptional coffee.
+  </p>
+  <p>
+    Every bean is cultivated with meticulous attention to detail—from selective picking
+    to careful processing. Our high cupping scores reflect an unwavering commitment
+    to quality over quantity.
+  </p>
+
+  <h3>Premium Green Beans</h3>
+  <p>Catigua variety cultivated for exceptional flavor profiles and consistency.</p>
+
+  <table class="lux-table">
+    <tr><td>Origin</td><td>Cedral Hills, Costa Rica</td></tr>
+    <tr><td>Farm</td><td>Agro Bernie</td></tr>
+    <tr><td>Variety</td><td>Catigua</td></tr>
+    <tr><td>Type</td><td>Single Origin</td></tr>
+    <tr><td>Altitude</td><td>1,600 MASL</td></tr>
+    <tr><td>Trees</td><td>35,000</td></tr>
+    <tr><td>Cupping Score</td><td>Please contact us</td></tr>
+  </table>
+
+  <p>
+    Our Catigua beans are known for their balanced acidity, rich body,
+    and complex flavor notes. Grown in the ideal microclimate of Costa Rica’s
+    Central Valley, each harvest delivers consistent quality that specialty roasters trust.
+  </p>
+
+  <form action="mailto:info@verdantreserve.com" method="post" enctype="text/plain">
+    <label for="email"><strong>Email us for samples & inquiries</strong></label><br/>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required />
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<section class="section">
+  <h2>Our Philosophy</h2>
+  <p>
+    Luxury is transparency, traceability, and uncompromising quality.
+    We partner directly with growers to ensure ethical sourcing and
+    exceptional flavor—from harvest to roast.
+  </p>
+</section>
+
+<footer>
+  © Verdant Reserve — Purveyors of Gourmet Green Beans Coffee
+</footer>
+
+</body>
+</html>
